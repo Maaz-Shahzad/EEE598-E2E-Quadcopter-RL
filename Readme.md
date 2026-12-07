@@ -2,7 +2,7 @@
 
 EEE598 Reinforcement Learning, Arizona State University. Team 11: Maaz Shahzad Mughal, Amogh Dudda.
 
-This repository reproduces the simulated end-to-end (E2E) result of:
+This repository reproduces the **simulated** end-to-end (E2E) result of:
 
 > R. Ferede, C. De Wagter, D. Izzo, and G. C. H. E. de Croon, "End-to-end Reinforcement Learning for Time-Optimal Quadcopter Flight," *2024 IEEE International Conference on Robotics and Automation (ICRA)*, pp. 6172–6177, 2024. DOI: [10.1109/ICRA57147.2024.10611665](https://doi.org/10.1109/ICRA57147.2024.10611665), arXiv: [2311.16948](https://arxiv.org/abs/2311.16948)
 
