@@ -117,7 +117,7 @@ Then open http://localhost:6006.
 | Path | Description |
 |---|---|
 | `models/quad_e2e_ppo_gatecenter_60M/quad_e2e_ppo_gatecenter_60M_final.zip` | Final E2E policy (60M steps) |
-| `models/quad_indi_ppo_20M/quad_indi_ppo_20M_final.zip` | INDI Net, paper-style (20M steps) |
+| `models/quad_e2e_ppo_corrected_track_30M/quad_e2e_ppo_corrected_track_30M_final.zip` | E2E policy trained to start from 1m away from gate 1 |
 | `models/quad_indi_ppo_full_20M/quad_indi_ppo_full_20M_final.zip` | INDI Net trained on the full simulator; despite the folder name, this is the 60M-step model |
 
 ## Notes
